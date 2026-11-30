@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# PyCharm settings
+.idea/
+
+# Raw dataset
+data/
+*.pkl
+
+# Trained models
+*.joblib
+
+# Previous experimental results
+results_before_alignment/
+
+# Temporary files
+*.zip
+.ipynb_checkpoints/
+
+# Credentials
+.env
+kaggle.json
+
+# Derived wafer-level data
+results/features.csv
