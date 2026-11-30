@@ -1,6 +1,10 @@
 
 # Robust Machine Learning for Semiconductor Wafer Defect Pattern Classification
 
+## Research Report
+
+[Read the Full Technical Report (PDF)](docs/WaferSense-ML_Independent_Technical_Report_Final.pdf)
+
 ## Project Overview
 
 This independent research project investigates how machine learning can classify semiconductor wafer defect patterns and how classification performance changes under simulated inspection noise.
@@ -87,6 +91,7 @@ Error bars represent the standard deviation across the three noise simulation ru
 
 | File | Description |
 |---|---|
+| docs/ | Full independent technical research report |
 | features.py | Mathematical feature extraction |
 | loader.py | Dataset loading and preprocessing |
 | train.py | Data splitting and model training |
@@ -151,6 +156,3 @@ IEEE Transactions on Semiconductor Manufacturing, 28(1), 1–12.
 
 https://doi.org/10.1109/TSM.2014.2364237
 
-## Research Report
-
-[Read the Full Technical Report (PDF)](docs/WaferSense-ML_Independent_Technical_Report_Final.pdf)
