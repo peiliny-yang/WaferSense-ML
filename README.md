@@ -150,3 +150,7 @@ for Large-Scale Data Sets.
 IEEE Transactions on Semiconductor Manufacturing, 28(1), 1–12.
 
 https://doi.org/10.1109/TSM.2014.2364237
+
+## Research Report
+
+[Read the Full Technical Report (PDF)](docs/WaferSense-ML_Independent_Technical_Report_Final.pdf)
