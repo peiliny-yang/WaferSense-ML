@@ -141,3 +141,12 @@ The experimental results were reproduced across Google Colab and a local Windows
 ## Technologies
 
 Python, NumPy, Pandas, scikit-learn, Matplotlib, KaggleHub, Pytest, Google Colab, and PyCharm.
+
+## References
+
+Wu, M.-J., Jang, J.-S. R., & Chen, J.-L. (2015).
+Wafer Map Failure Pattern Recognition and Similarity Ranking
+for Large-Scale Data Sets.
+IEEE Transactions on Semiconductor Manufacturing, 28(1), 1–12.
+
+https://doi.org/10.1109/TSM.2014.2364237
